@@ -34,7 +34,7 @@ Abra esta pasta em uma ferramenta de IA que lê arquivos, como o Claude Code, o 
 
 1. **Ensinar algo novo.** Cole o material em um arquivo dentro de `fontes/` (há um modelo em [modelos/fonte.md](modelos/fonte.md)) e diga: *"ingere a fonte nova"*. A IA atualiza as páginas da wiki e anota tudo em [wiki/log.md](wiki/log.md).
 2. **Perguntar.** *"Quem tem o passeio mais barato para casal?"* ou *"Alguém reembolsa quando fica nublado?"*. A resposta vem com o link da página de onde saiu.
-3. **Criar conteúdo.** *"Faz um preview e 4 stories sobre a chuva de meteoros de dezembro."* A IA consulta a wiki para não copiar a concorrência e segue o [guia de stories](conteudo/guia-stories.md).
+3. **Criar conteúdo.** *"Faz um preview e 4 stories sobre a chuva de meteoros de dezembro."* A IA consulta a wiki para não copiar a concorrência, segue o [guia de stories](conteudo/guia-stories.md) e gera as imagens prontas para postar com `scripts/gerar_stories.py`.
 4. **Fazer faxina.** *"Revisa a wiki."* A IA procura informação contraditória, página sem fonte e preço desatualizado.
 
 ## Mapa do projeto

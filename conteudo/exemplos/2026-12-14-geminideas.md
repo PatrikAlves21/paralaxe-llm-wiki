@@ -2,6 +2,7 @@
 tipo: preview + stories
 data: 2026-12-14
 assunto: Geminídeas e as saídas do resto de dezembro
+selo: Geminídeas
 paginas_da_wiki_usadas:
   - wiki/empresa/paralaxe.md
   - wiki/temas/nuvem-e-reembolso.md

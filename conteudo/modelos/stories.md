@@ -2,6 +2,7 @@
 tipo: stories
 data: AAAA-MM-DD
 assunto:
+selo: rótulo curto que aparece no alto de cada imagem (até 3 palavras)
 telas: 4
 paginas_da_wiki_usadas:
   - wiki/empresa/paralaxe.md

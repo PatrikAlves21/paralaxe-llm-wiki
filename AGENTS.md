@@ -31,6 +31,7 @@ Comece por `wiki/index.md`, abra só as páginas necessárias e responda com o l
 1. Leia `marca/voz.md`, `conteudo/guia-preview.md` ou `conteudo/guia-stories.md` e `conteudo/banco-de-frases.md`.
 2. Leia `wiki/temas/tom-de-voz-do-mercado.md` para **não** soar igual à concorrência e `wiki/empresa/paralaxe.md` para saber o que a Paralaxe pode prometer.
 3. Escreva usando `conteudo/modelos/`. Salve em `conteudo/exemplos/AAAA-MM-DD-assunto.md`.
+3a. Se forem stories, gere as imagens: `python3 scripts/gerar_stories.py conteudo/exemplos/AAAA-MM-DD-assunto.md`. O script cria a pasta `conteudo/exemplos/AAAA-MM-DD-assunto/` com um PNG por tela (1080 × 1920) e um `index.html` para ver tudo lado a lado. Abra cada PNG para conferir se há texto cortado ou apertado; se houver, encurte o texto no `.md` e rode de novo. Nunca edite os PNG à mão. Entregue à pessoa o caminho da pasta.
 4. Nunca cite concorrente pelo nome em texto público e nunca invente preço, data ou avaliação que não está na wiki.
 
 ## Operação 4: revisar a wiki
