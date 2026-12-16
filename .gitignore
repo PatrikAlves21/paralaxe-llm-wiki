@@ -1,0 +1,26 @@
+# Tudo que é real, pessoal ou de cliente fica em privado/ e nunca sobe.
+privado/*
+!privado/LEIA.md
+
+# Segredos e configurações locais
+.env
+.env.*
+*.key
+*.pem
+credentials*.json
+.claude/settings.local.json
+
+# Exportações brutas que costumam carregar dados pessoais
+*.csv.bak
+exports/
+prints/
+*.xlsx
+
+# Sistema e editores
+.DS_Store
+Thumbs.db
+.obsidian/workspace*
+.vscode/
+.idea/
+__pycache__/
+.venv/

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="Monograma P em forma de capacete"><defs>
+<linearGradient id="casco" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0%" stop-color="#f4f5f7"/>
+  <stop offset="60%" stop-color="#f6ebcb"/>
+  <stop offset="100%" stop-color="#f0e5c5"/>
+</linearGradient>
+<linearGradient id="visor" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0%" stop-color="#ce9a46"/>
+  <stop offset="45%" stop-color="#3a362d"/>
+  <stop offset="100%" stop-color="#14181f"/>
+</linearGradient>
+<linearGradient id="visorFundo" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0%" stop-color="#6e5a82"/>
+  <stop offset="55%" stop-color="#242a33"/>
+  <stop offset="100%" stop-color="#14181f"/>
+</linearGradient>
+<linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0%" stop-color="#9aa3b0"/>
+  <stop offset="45%" stop-color="#313844"/>
+  <stop offset="100%" stop-color="#14181f"/>
+</linearGradient>
+</defs>
+<g transform="translate(0.0,0.0) scale(1.0)">
+  <!-- casco em forma de P -->
+  <path d="M 40 26 H 106 C 148 26 174 56 174 88 C 174 120 148 150 106 150 H 78 V 166 L 70 174 H 40 Z"
+        fill="url(#casco)" stroke="#14181f" stroke-width="4" stroke-linejoin="round"/>
+  <!-- luz de borda no topo -->
+  <path d="M 46 32 H 106 C 140 32 162 54 166 78" fill="none" stroke="#f4f5f7" stroke-width="2.5" stroke-linecap="round" stroke-opacity="0.9"/>
+  <!-- visor (miolo do P) -->
+  <path d="M 78 50 H 106 C 134 50 150 68 150 88 C 150 108 134 126 106 126 H 78 Z"
+        fill="url(#visor)" stroke="#14181f" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M 86 58 H 104 C 122 58 134 66 139 78" fill="none" stroke="#f4f5f7" stroke-width="3" stroke-linecap="round" stroke-opacity="0.55"/>
+  <polygon points="122.0,97.0 123.8,102.2 129.0,104.0 123.8,105.8 122.0,111.0 120.2,105.8 115.0,104.0 120.2,102.2" fill="#f6ebcb" fill-opacity="0.85"/>
+  <circle cx="98" cy="112" r="2" fill="#b5657d"/>
+  <!-- lanterna lateral -->
+  <rect x="50" y="48" width="16" height="22" rx="3" fill="url(#metal)" stroke="#14181f" stroke-width="2"/>
+  <rect x="53" y="52" width="10" height="7" rx="1.5" fill="#ce9a46"/>
+  <!-- anel do pescoço -->
+  <rect x="34" y="138" width="50" height="10" rx="2" fill="url(#metal)" stroke="#14181f" stroke-width="2.5"/>
+  <circle cx="44" cy="143" r="2" fill="#b5657d"/>
+  <circle cx="74" cy="143" r="2" fill="#ce9a46"/>
+</g></svg>
